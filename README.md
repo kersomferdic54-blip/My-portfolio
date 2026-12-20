@@ -45,7 +45,7 @@ An interactive digital whiteboard developed with the help of Artificial Intellig
 
 Explore my portfolio to learn more about my skills, projects, and development journey.
 
-**Live Website:** [Add Your Portfolio Link Here]
+**Live Website:** https://kersom-portfolio.netlify.app/
 
 ## 📬 Contact Me
 
